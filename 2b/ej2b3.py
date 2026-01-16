@@ -1,4 +1,6 @@
 """
+Jefferson Vivas
+
 Enunciado:
 Implementa una función 'triangle_area_calculate', que recibe dos parámetros,
 que corresponden a la altura y la base de un triángulo que deben
@@ -21,42 +23,23 @@ Ejemplo:
     Salida:
     742.5
 
-
-Enunciat:
-Implementa una funció 'triangle_area_calculate', que rebi dos paràmetres,
-que corresponen a l'alçada i la base d'un triangle i que han de
-ser números positius. Aquests paràmetres han de ser nomenats correctament,
-considerant les bones pràctiques de programació PEP8.
-La funció ha de retornar el càlcul de l'àrea d'un triangle mitjançant les
-dades introduïdes, addicionalment, el codi ha de tenir comentaris de manera
-que es vagi explicant el procediment.
-
-Paràmetres:
-Són dos paràmetres, que corresponen a l'alçada i la base de
-un triangle i que han de ser números positius. S'han de crear correctament
-utilitzant les bones pràctiques de programació PEP8.
-
-
-Exemple:
-     Entrada:
-     triangle_area_calculate(33, 45)
-
-     Sortida:
-     742.5
-
 """
 
 
-def triangle_area_calculate(
-    base, height):
+def triangle_area_calculate(base, height):
     # Write here your code
-    pass
-
+    # Comprobación de que los parámetros son positivos
+    if base <= 0 or height <= 0:
+        # Si no lo son, se lanza una excepción
+        raise ValueError("Los parámetros deben ser números positivos.")
+    else:
+        # Cálculo del área del triángulo
+        area = ((base * height)/2)
+    return area
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta
 # el script
 
 # Si vols provar el teu codi, descomenta les línies següents i executa
 # l'scrip
-
 # print(triangle_area_calculate(33, 45))

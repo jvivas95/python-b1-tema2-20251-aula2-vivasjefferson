@@ -1,0 +1,5 @@
+{
+  "python.testing.pytestArgs": ["2d"],
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestEnabled": true
+}
