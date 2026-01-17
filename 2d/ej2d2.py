@@ -1,4 +1,6 @@
 """
+Jefferson Vivas
+
 Enunciado:
 Implementa la función 'calculate_max_and_min' que reciba como parámetro una
 lista de números 'list_numbers', se deben considerar los casos en los que los
@@ -56,7 +58,7 @@ def calculate_max_and_min(list_numbers):
             min_num = num
             print(f"Greater: {max_num}\nLesser: {min_num}")
     
-    return max_num, min_num
+    return min_num, max_num
 
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
@@ -65,5 +67,3 @@ def calculate_max_and_min(list_numbers):
 # print(
 #     "\nResult: ", calculate_max_and_min([10, 5.1, 0, -2, 31, 55, 70, -10, 200, -55.55])
 # )
-
-calculate_max_and_min([10, 5.1, 0, -2, 31, 55, 70, -10, 200, -55.55])
